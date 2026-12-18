@@ -1,6 +1,6 @@
 # Tentacle Hand Control
 
-Computer vision controller for an interactive robotic tentacle, built for the Moscow 2030 exhibition (August 2025). Visitors moved the tentacle with their hands in front of a camera.
+Computer vision controller for the bionic tentacles of **[Flora](https://robohall.tech/projects/flora)**, a five-metre robotic installation with 800+ living plants by media-art studio Robohall. It was shown for 30 days at the Moscow 2030 exhibition-forum at Bauman Moscow State Technical University (2025). Visitors moved the tentacles with their hands in front of a camera.
 
 ![Robotic tentacle](tentacle.jpg)
 
@@ -32,4 +32,4 @@ Python, OpenCV, MediaPipe, MQTT (paho-mqtt)
 
 ## My part
 
-I wrote the computer vision side: hand tracking, gesture detection and publishing commands over MQTT. The robot hardware and its controller were built by the installation's creators.
+I wrote the computer vision side: hand tracking, gesture detection and publishing commands over MQTT. The robot hardware and its controller were built by Robohall.
